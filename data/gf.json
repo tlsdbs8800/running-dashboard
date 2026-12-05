@@ -1998,13 +1998,13 @@
   "weight": [],
   "sleep": [
     {
-      "date": "2026-11-27",
+      "date": "2026-12-05",
       "score": null,
       "durationMin": null
     }
   ],
   "trainingReadiness": null,
-  "lastSync": "2026-11-27T20:52:13.550051",
+  "lastSync": "2026-12-05T21:13:14.491261",
   "birthYear": 2001,
   "age": 25,
   "mafHR": 155

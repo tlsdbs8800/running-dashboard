@@ -7,6 +7,42 @@
   "goalTimeMin": 120,
   "activities": [
     {
+      "id": 25241652748,
+      "date": "2026-11-30",
+      "distanceM": 6002,
+      "durationSec": 2779,
+      "avgHR": 146.0,
+      "maxHR": 159.0,
+      "avgPaceSecPerKm": 463,
+      "calories": 419.0,
+      "name": "Sydney Running",
+      "cadence": 191,
+      "groundContactTimeMs": 260,
+      "verticalOscillationCm": 6.3,
+      "verticalRatio": 9.4,
+      "strideLengthCm": 67.5,
+      "avgPowerW": 226,
+      "normPowerW": 228,
+      "aerobicEffect": 2.8,
+      "anaerobicEffect": null,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "trainingLoad": 46,
+      "hrZoneSec": [
+        388,
+        2278,
+        81,
+        0,
+        0
+      ],
+      "elevationGainM": 53,
+      "fastest1kmSec": 447.8320007324219,
+      "fastest5kmSec": 2297.965087890625,
+      "steps": 8836,
+      "startTimeLocal": "2026-11-30 15:40:41",
+      "tempC": 22.8,
+      "humidity": 56
+    },
+    {
       "id": 25212174607,
       "date": "2026-11-27",
       "distanceM": 8004,
@@ -39,8 +75,8 @@
       "fastest5kmSec": 2276.344970703125,
       "steps": 11578,
       "startTimeLocal": "2026-11-27 15:29:28",
-      "tempC": 25.4,
-      "humidity": 63
+      "tempC": 25.9,
+      "humidity": 61
     },
     {
       "id": 25180324528,
@@ -75,8 +111,8 @@
       "fastest5kmSec": 2346.22412109375,
       "steps": 8804,
       "startTimeLocal": "2026-11-24 16:36:48",
-      "tempC": 21.0,
-      "humidity": 70
+      "tempC": 20.7,
+      "humidity": 69
     },
     {
       "id": 25168856265,
@@ -111,8 +147,8 @@
       "fastest5kmSec": 2126.5,
       "steps": 8208,
       "startTimeLocal": "2026-11-23 14:49:54",
-      "tempC": 27.5,
-      "humidity": 59
+      "tempC": 28.4,
+      "humidity": 55
     },
     {
       "id": 25128011783,
@@ -3783,6 +3819,10 @@
   ],
   "vo2max": [
     {
+      "date": "2026-11-30",
+      "value": 47.1
+    },
+    {
       "date": "2026-11-27",
       "value": 47.2
     },
@@ -3959,20 +3999,13 @@
   ],
   "sleep": [
     {
-      "date": "2026-11-27",
-      "score": 65,
-      "durationMin": 353
+      "date": "2026-12-05",
+      "score": null,
+      "durationMin": null
     }
   ],
-  "trainingReadiness": {
-    "date": "2026-11-27",
-    "score": 37,
-    "level": "LOW",
-    "feedbackShort": "LISTEN_TO_YOUR_BODY",
-    "sleepScore": 65,
-    "recoveryTimeMin": 1222
-  },
-  "lastSync": "2026-11-27T20:51:09.650267",
+  "trainingReadiness": null,
+  "lastSync": "2026-12-05T21:12:13.753198",
   "birthYear": 1992,
   "age": 34,
   "mafHR": 146

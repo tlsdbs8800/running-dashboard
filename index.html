@@ -98,7 +98,7 @@
 <body>
 <div class="container">
   <h1>🏃 러닝 코치 대시보드</h1>
-  <div class="sync-time">마지막 동기화: 2026. 11. 27. PM 8:51:09</div>
+  <div class="sync-time">마지막 동기화: 2026. 12. 5. PM 9:12:13</div>
 
   <!-- Daily Report: morning/evening -->
   
@@ -296,23 +296,23 @@
   <div class="grid4">
     <div class="card">
       <div class="card-title">훈련 준비도</div>
-      <div class="big-num" style="color:var(--orange)">
-        37<span style="font-size:16px;font-weight:400">/100</span>
+      <div class="big-num" style="color:var(--red)">
+        --<span style="font-size:16px;font-weight:400">/100</span>
       </div>
       <div class="sub">
-        <span class="badge badge-low">
-          LOW
+        <span class="badge badge-moderate">
+          --
         </span>
       </div>
     </div>
     <div class="card">
       <div class="card-title">수면 점수</div>
-      <div class="big-num">65</div>
-      <div class="sub">5시간 53분</div>
+      <div class="big-num">--</div>
+      <div class="sub">--</div>
     </div>
     <div class="card">
       <div class="card-title">VO2 Max</div>
-      <div class="big-num">47.2</div>
+      <div class="big-num">47.1</div>
       <div class="sub">평균~양호 구간</div>
     </div>
     <div class="card">
@@ -628,6 +628,17 @@
       </thead>
       <tbody>
         <tr>
+            <td>2026-11-30</td>
+            <td>6.00km</td>
+            <td>7:43/km</td>
+            <td>146 bpm</td>
+            <td><span class="pace-chip z2">Z2</span></td>
+            <td>191 spm</td>
+            <td>260 ms</td>
+            <td>6.3 cm</td>
+            <td>228 W</td>
+            <td>유산소기초</td>
+          </tr><tr>
             <td>2026-11-27</td>
             <td>8.00km</td>
             <td>7:40/km</td>
@@ -726,17 +737,6 @@
             <td>6.3 cm</td>
             <td>243 W</td>
             <td>유산소기초</td>
-          </tr><tr>
-            <td>2026-11-05</td>
-            <td>15.01km</td>
-            <td>8:13/km</td>
-            <td>148 bpm</td>
-            <td><span class="pace-chip z3">Z3</span></td>
-            <td>191 spm</td>
-            <td>262 ms</td>
-            <td>6.1 cm</td>
-            <td>213 W</td>
-            <td>유산소기초</td>
           </tr>
       </tbody>
     </table>
@@ -830,9 +830,9 @@
 </div>
 
 <script>
-const yunhoWeekly = [{"label":"09/13","km":8},{"label":"09/20","km":24},{"label":"09/27","km":25},{"label":"10/04","km":21},{"label":"10/11","km":9},{"label":"10/18","km":20},{"label":"10/25","km":26},{"label":"11/01","km":26},{"label":"11/08","km":27},{"label":"11/15","km":28},{"label":"11/22","km":20},{"label":"11/29","km":0}];
+const yunhoWeekly = [{"label":"09/13","km":8},{"label":"09/20","km":24},{"label":"09/27","km":25},{"label":"10/04","km":21},{"label":"10/11","km":9},{"label":"10/18","km":20},{"label":"10/25","km":26},{"label":"11/01","km":26},{"label":"11/08","km":27},{"label":"11/15","km":28},{"label":"11/22","km":20},{"label":"11/29","km":6}];
 const gfWeekly = [{"label":"09/13","km":0},{"label":"09/20","km":7},{"label":"09/27","km":14},{"label":"10/04","km":14},{"label":"10/11","km":8},{"label":"10/18","km":6},{"label":"10/25","km":16},{"label":"11/01","km":16},{"label":"11/08","km":17},{"label":"11/15","km":18},{"label":"11/22","km":10},{"label":"11/29","km":0}];
-const yunhoLR = [{"label":"09/13","km":5,"elevationGainM":34,"tempC":10.4,"humidity":59},{"label":"09/20","km":13,"elevationGainM":57,"decouplingPct":8,"tempC":23.3,"humidity":67},{"label":"09/27","km":14,"elevationGainM":29,"decouplingPct":7.9,"tempC":31.2,"humidity":17},{"label":"10/04","km":10,"elevationGainM":49,"decouplingPct":10.2,"tempC":19.6,"humidity":56},{"label":"10/11","km":9,"elevationGainM":19,"decouplingPct":1.6,"tempC":15.7,"humidity":76},{"label":"10/18","km":14,"elevationGainM":71,"decouplingPct":9.2,"tempC":21.8,"humidity":66},{"label":"10/25","km":15,"elevationGainM":87,"decouplingPct":3,"tempC":22.4,"humidity":52},{"label":"11/01","km":15,"elevationGainM":121,"decouplingPct":-8,"tempC":19.4,"humidity":44},{"label":"11/08","km":16,"elevationGainM":122,"decouplingPct":-2.6,"tempC":23.1,"humidity":57},{"label":"11/15","km":16,"elevationGainM":99,"decouplingPct":0.8,"tempC":25.8,"humidity":55},{"label":"11/22","km":8,"elevationGainM":31,"tempC":25.4,"humidity":63},{"label":"11/29","km":null}];
+const yunhoLR = [{"label":"09/13","km":5,"elevationGainM":34,"tempC":10.4,"humidity":59},{"label":"09/20","km":13,"elevationGainM":57,"decouplingPct":8,"tempC":23.3,"humidity":67},{"label":"09/27","km":14,"elevationGainM":29,"decouplingPct":7.9,"tempC":31.2,"humidity":17},{"label":"10/04","km":10,"elevationGainM":49,"decouplingPct":10.2,"tempC":19.6,"humidity":56},{"label":"10/11","km":9,"elevationGainM":19,"decouplingPct":1.6,"tempC":15.7,"humidity":76},{"label":"10/18","km":14,"elevationGainM":71,"decouplingPct":9.2,"tempC":21.8,"humidity":66},{"label":"10/25","km":15,"elevationGainM":87,"decouplingPct":3,"tempC":22.4,"humidity":52},{"label":"11/01","km":15,"elevationGainM":121,"decouplingPct":-8,"tempC":19.4,"humidity":44},{"label":"11/08","km":16,"elevationGainM":122,"decouplingPct":-2.6,"tempC":23.1,"humidity":57},{"label":"11/15","km":16,"elevationGainM":99,"decouplingPct":0.8,"tempC":25.8,"humidity":55},{"label":"11/22","km":8,"elevationGainM":31,"tempC":25.9,"humidity":61},{"label":"11/29","km":6,"elevationGainM":53,"tempC":22.8,"humidity":56}];
 const gfLR = [{"label":"09/13","km":null},{"label":"09/20","km":7,"elevationGainM":23,"tempC":23.3,"humidity":67},{"label":"09/27","km":8,"elevationGainM":21,"tempC":31,"humidity":17},{"label":"10/04","km":8,"elevationGainM":40,"tempC":19.6,"humidity":56},{"label":"10/11","km":8,"elevationGainM":23,"tempC":16.7,"humidity":73},{"label":"10/18","km":6,"elevationGainM":68,"tempC":21.2,"humidity":53},{"label":"10/25","km":10,"elevationGainM":44},{"label":"11/01","km":10,"elevationGainM":74,"decouplingPct":3.2,"tempC":20.2,"humidity":43},{"label":"11/08","km":11,"elevationGainM":80,"decouplingPct":3,"tempC":22.3,"humidity":59},{"label":"11/15","km":12,"elevationGainM":81,"decouplingPct":5,"tempC":25.2,"humidity":57},{"label":"11/22","km":6,"elevationGainM":26,"tempC":21,"humidity":70},{"label":"11/29","km":null}];
 
 const chartDefaults = {
@@ -890,7 +890,7 @@ new Chart(document.getElementById('longRunChart'), {
 });
 
 // Pace trend (sec/km → display as min:sec)
-const paceTrend = [{"date":"10-06","pace":450,"hr":143,"zone":2},{"date":"10-08","pace":496,"hr":139,"zone":2},{"date":"10-15","pace":454,"hr":140,"zone":2},{"date":"10-19","pace":481,"hr":132,"zone":1},{"date":"10-22","pace":501,"hr":146,"zone":2},{"date":"10-26","pace":473,"hr":132,"zone":1},{"date":"10-27","pace":439,"hr":143,"zone":2},{"date":"10-29","pace":490,"hr":152,"zone":3},{"date":"11-02","pace":472,"hr":138,"zone":2},{"date":"11-04","pace":464,"hr":146,"zone":2},{"date":"11-05","pace":493,"hr":148,"zone":3},{"date":"11-09","pace":426,"hr":145,"zone":2},{"date":"11-10","pace":474,"hr":136,"zone":2},{"date":"11-12","pace":506,"hr":150,"zone":3},{"date":"11-16","pace":431,"hr":147,"zone":3},{"date":"11-17","pace":489,"hr":132,"zone":1},{"date":"11-19","pace":515,"hr":141,"zone":2},{"date":"11-23","pace":430,"hr":146,"zone":2},{"date":"11-24","pace":473,"hr":130,"zone":1},{"date":"11-27","pace":460,"hr":145,"zone":2}];
+const paceTrend = [{"date":"10-08","pace":496,"hr":139,"zone":2},{"date":"10-15","pace":454,"hr":140,"zone":2},{"date":"10-19","pace":481,"hr":132,"zone":1},{"date":"10-22","pace":501,"hr":146,"zone":2},{"date":"10-26","pace":473,"hr":132,"zone":1},{"date":"10-27","pace":439,"hr":143,"zone":2},{"date":"10-29","pace":490,"hr":152,"zone":3},{"date":"11-02","pace":472,"hr":138,"zone":2},{"date":"11-04","pace":464,"hr":146,"zone":2},{"date":"11-05","pace":493,"hr":148,"zone":3},{"date":"11-09","pace":426,"hr":145,"zone":2},{"date":"11-10","pace":474,"hr":136,"zone":2},{"date":"11-12","pace":506,"hr":150,"zone":3},{"date":"11-16","pace":431,"hr":147,"zone":3},{"date":"11-17","pace":489,"hr":132,"zone":1},{"date":"11-19","pace":515,"hr":141,"zone":2},{"date":"11-23","pace":430,"hr":146,"zone":2},{"date":"11-24","pace":473,"hr":130,"zone":1},{"date":"11-27","pace":460,"hr":145,"zone":2},{"date":"11-30","pace":463,"hr":146,"zone":2}];
 const zoneColors = ['#6b7280','#16a34a','#2563eb','#d97706','#dc2626','#9333ea'];
 if (document.getElementById('paceTrendChart') && paceTrend.length > 0) {
   new Chart(document.getElementById('paceTrendChart'), {
@@ -928,7 +928,7 @@ if (document.getElementById('paceTrendChart') && paceTrend.length > 0) {
 }
 
 // HR zone bar chart
-const zoneCounts = [6,16,8,0,0];
+const zoneCounts = [6,17,7,0,0];
 const yunhoMAF = 146;
 function hrZoneLabels(maf) {
   return [`Z1\n<${maf-10}`, `Z2\n${maf-10}~${maf}`, `Z3\n~${maf+15}`, `Z4\n~${maf+28}`, `Z5\n${maf+29}+`];
